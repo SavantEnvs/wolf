@@ -1,0 +1,11 @@
+project: savantenvs/wolf
+target: rtsp-server
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rtsp-server/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_rtsp_server
+    libfuzzer: true
+    timeout: 5

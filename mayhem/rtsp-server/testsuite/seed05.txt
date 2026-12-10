@@ -1,0 +1,10 @@
+RTSP/1.0 404 NOT OK
+CSeq: 1
+X-GS-ClientVersion: 14
+Host: 10.1.2.49
+
+v=0
+o=android 0 14 IN IPv4 0.0.0.0
+s=NVIDIA Streaming Client
+a=x-nv-video[0].clientViewportWd:1920
+a=x-nv-video[0].clientViewportHt:1080

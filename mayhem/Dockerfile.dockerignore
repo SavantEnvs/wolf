@@ -1,0 +1,3 @@
+# Upstream's .dockerignore drops everything but src/; BuildKit reads this file instead for
+# mayhem/Dockerfile so the whole checkout (incl. .git, tests/, mayhem/) reaches /mayhem.
+mayhem/build
